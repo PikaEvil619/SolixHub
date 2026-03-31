@@ -1,5 +1,5 @@
 task.spawn(function()  
-    loadstring(game:HttpGet("https://pastebin.com/raw/iR9meU9u"))()
+    loadstring(game:HttpGet("https://pastebin.com/raw/tFANeadP"))()
 end)
 task.wait(0.2)
 
